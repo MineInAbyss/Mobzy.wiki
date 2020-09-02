@@ -1,0 +1,3 @@
+Since NMS (the obfuscated Minecraft server package) needs to be used to inject custom entities into the server, Mobzy has some helper extension functions and typealiases to make the injection code readable.
+
+As these helpers, including the injection code itself, may be very useful to other devs, they may be split into a separate library in the future. Perhaps we may even provide some extensions for older Minecraft versions, but for now only the latest version will be support.
